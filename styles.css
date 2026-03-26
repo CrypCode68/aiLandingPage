@@ -1,0 +1,899 @@
+body {
+  padding: 0;
+
+  box-sizing: border-box;
+  background-color: rgba(128, 128, 128, 0.473);
+  width: 1200px;
+  margin: 0 auto;
+
+  
+  
+}
+
+/* HEADER */
+
+nav {
+  border: 2px solid grey;
+  display: flex;
+  justify-content: space-evenly;
+  border: 2px solid grey;
+  border-radius: 50px;
+  height: 40px;
+  justify-self: center;
+  margin-top: 16px;
+  padding: 10px;
+  width: 900px;
+  gap: 6rem;
+  background-color: white;
+}
+
+.Icon-1 {
+  margin-right: 100px;
+  margin-bottom: 80px;
+  background-color: black;
+}
+
+.Nav-head {
+  display: flex;
+  gap: 1rem;
+  font-size: 13px;
+
+  color: rgb(128, 128, 128);
+}
+
+.Lens {
+  color: rgba(0, 0, 0, 0.979);
+  font-size: bold;
+  margin-top: 13px;
+}
+
+.bac {
+  border-radius: 24px;
+  padding: px;
+  width: 120px;
+  background-color: black;
+}
+
+.bac a {
+  color: white;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.fa-solid {
+  padding: 4px;
+  border-radius: 13px;
+  background-color: white;
+}
+
+/* 2ND SECTION */
+
+.ai {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.ai-span {
+  color: rgba(0, 0, 0, 0.699);
+}
+
+.ai h2 {
+  line-height: 1.1;
+  font-size: 46px;
+  text-align: center;
+}
+
+.ai h3 {
+  font-size: 13px;
+  text-align: center;
+}
+
+.ai-btn {
+  display: flex;
+  gap: 5px;
+}
+
+.Gs-btn {
+  border-radius: 30px;
+  padding-right: 18px;
+  height: 28px;
+  font-size: 12px;
+  background-color: black;
+  color: white;
+}
+
+.Gs-btn i {
+  background-color: black;
+}
+
+.Rq-btn {
+  border-radius: 30px;
+  padding-right: 18px;
+  height: 28px;
+  font-size: 12px;
+  background-color: black;
+  color: white;
+}
+
+.Rq-btn i {
+  background-color: black;
+}
+
+/* 3rd section */
+
+.containerdiv {
+  border: 2px solid rgba(128, 128, 128, 0.199);
+  padding: 15px;
+  margin-left: 280px;
+  margin-top: 25px;
+  border-radius: 11px;
+
+  width: fit-content;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.switch {
+  display: flex;
+  gap: 8px;
+}
+
+.action {
+  /* border: 2px solid green; */
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  border-radius: 20px;
+}
+
+.act-elt {
+  border: 2px solid rgba(128, 128, 128, 0.199);
+  display: flex;
+  align-items: center;
+  gap: 2.8rem;
+  border-radius: 12px;
+  padding: 11px;
+  font-size: 14px;
+  background-color: rgba(128, 128, 128, 0.26);
+
+}
+
+.act-elt span {
+  border: 2px solid grey;
+  background-color: rgba(255, 255, 255, 0.418);
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* 4th section */
+
+.taskbar {
+  display: grid;
+  flex-direction: column;
+  gap: 12px;
+
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.LiveTask {
+  margin-top: 1px;
+  border: 2px solid grey;
+  display: flex;
+  align-items: flex-start;
+  padding: 13px;
+  border-radius: 12px;
+  align-items: center;
+  height: 7vh;
+  gap: 1rem;
+  background-color: white;
+}
+
+.LiveTask i {
+  height: 20px;
+  background: none;
+  width: 25px;
+  background-color: black;
+  color: orange;
+  padding: 4px;
+  border-radius: 24px;
+  display: FLEX;
+  justify-content: center;
+}
+
+.lt1,
+.lt2,
+.lt3 {
+  font-size: 14px;
+}
+
+.What-Is-Lens {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.lenscol {
+  font-size: 29px;
+  font-weight: bold;
+  font
+}
+
+.lenscol span {
+  color: rgba(0, 0, 0, 0.699);
+}
+
+.understand {
+  font-size: 11px;
+}
+
+.WIL {
+  margin-top: 65px;
+  border-top: 1px solid rgba(128, 128, 128, 0.199);
+  border-bottom: 1px solid rgba(128, 128, 128, 0.199);
+
+  padding: 40px 0;
+}
+.Lens-grid {
+  display: grid;
+  grid-template-columns: 290px 320px 320px;
+  grid-template-rows: 150px 150px;
+  justify-content: center;
+  margin-top: 10px;
+  position: relative;
+
+  /* padding: 80px 0; */
+  /* border-top: 1px solid white; */
+}
+
+.grid-a {
+  border: 3px solid grey;
+  grid-row: span 2;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: white;
+}
+
+.grid-a h3 {
+  /* border: 2px solid green; */
+  font-size: 14px;
+  text-align: start;
+
+  /* text-align: center; */
+}
+
+.grid-a p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.grid-b {
+  border: 3px solid grey;
+  border-radius: 10px;
+
+  text-align: center;
+
+  align-content: center;
+  font-size: 14px;
+}
+
+.grid-b i {
+  padding: 7px;
+  border-radius: 3px;
+  background-color: black;
+  color: orange;
+  margin-top: 20px;
+}
+
+.grid-c {
+  border: 3px solid grey;
+  border-radius: 10px;
+  text-align: center;
+
+  align-content: center;
+  font-size: 14px;
+}
+
+.grid-c i {
+  padding: 7px;
+  border-radius: 3px;
+  background-color: black;
+  color: orange;
+}
+
+.grid-d {
+  border: 3px solid grey;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+
+  align-content: center;
+}
+
+.grid-d i {
+  padding: 7px;
+  border-radius: 3px;
+  background-color: black;
+  color: orange;
+  margin-top: 20px;
+}
+
+.grid-e {
+  border: 3px solid grey;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+
+  align-content: center;
+}
+
+.grid-e i {
+  padding: 7px;
+  border-radius: 3px;
+  background-color: black;
+  color: orange;
+}
+
+/* 6th section */
+
+.Core{
+  border-bottom:1px solid rgba(128, 128, 128, 0.199);
+
+}
+.CoreHead {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.CoreHead h2 {
+  font-size: 35px;
+}
+
+.CoreHead p {
+  font-size: 10px;
+}
+
+.CoreHead span {
+  color: rgba(0, 0, 0, 0.699);
+}
+
+.core-grid {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 250px 250px 250px;
+  grid-template-rows: 150px 150px;
+  justify-content: center;
+  padding: 50px 0;
+}
+
+.grid-a1,
+.grid-a2,
+.grid-a3,
+.grid-a4,
+.grid-a5,
+.grid-a6 {
+  border: 3px solid grey;
+  border-radius: 10px;
+  font-size: 13px;
+  text-align: justify;
+  background-color: white;
+
+  padding: 10px;
+}
+
+.grid-a1 i,
+.grid-a2 i,
+.grid-a3 i,
+.grid-a4 i,
+.grid-a5 i,
+.grid-a6 i {
+  padding: 8px;
+  background: black;
+  color: orange;
+}
+
+.grid-a3 i {
+  border-radius: 10px;
+}
+
+.grid-a5 p {
+  color: red;
+  line-height: 1.3;
+}
+
+.grid-a5 {
+background-color: rgba(255, 255, 255, 0.418);;
+}
+
+.Content {
+  display: flex;
+  gap: 10em;
+}
+
+.ALI {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 2em;
+  margin-top: 80px ;
+}
+
+.Advanced {
+  font-size: 24px;
+}
+
+.Advanced p {
+  font-size: 14px;
+}
+
+.Content-end p {
+  font-size: 16px;
+}
+
+.content-endgrid {
+  display: flex;
+  gap: 7px;
+}
+
+.content-endgrid i {
+  background-color: black;
+  color: orange;
+  height: 25px;
+  padding: 6px;
+}
+
+.Ext {
+  border: 2px solid rgba(128, 128, 128, 0.199);
+  padding: 15px;
+  border-radius: 6px;
+  width: 480px;
+}
+
+.Mae {
+  display: flex;
+  gap: 10em;
+}
+
+.grid-Maw {
+  border: 2px solid grey;
+  padding: 6px;
+  border-radius: 7px;
+}
+
+.grid-Maw:nth-child(2) {
+  background-color: white;
+}
+.grid-Maw h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.grid-Maw p {
+  font-size: 15px;
+}
+.grid-MawCont {
+  display: grid;
+  gap: 12px;
+}
+
+.WUL {
+  margin-top: 80px;
+  border-top: 1px solid rgba(128, 128, 128, 0.199);
+
+}
+
+.Who-Use {
+  text-align: center;
+  
+}
+
+.Who-Use h3{
+  font-size: 26px;
+}
+
+.WUL-grid {
+
+   border: 2px solid rgba(128, 128, 128, 0.199);
+  border-radius:20px;
+  width: 680px;
+  margin: 0 auto;
+  justify-items: center;
+  padding: 40px 60px;
+  background-color: rgba(255, 255, 255, 0.418);;
+
+}
+
+.WUL-head {
+  display: flex;
+  gap: 10em;
+  font-size: 14px;
+  
+
+}
+
+.Wul-gridlens{
+
+  display: grid;
+  grid-template-columns: repeat(2, 300px);
+  grid-template-rows: 50px 50px 50px 50px;
+  margin: 0 auto;
+column-gap: 5em;
+row-gap: 2px;
+
+
+
+ 
+}
+
+.WUL-gridbox{
+  border: 2px solid white;
+border-radius: 13px;
+padding: 8px;
+ background-color: white;
+}
+
+
+.SandE{
+  display: flex;
+  gap: 5em;
+justify-content: center;
+
+
+margin: 60px 0;
+border-top: 1px  solid rgba(128, 128, 128, 0.199);
+;
+}
+
+.gridseccont{
+  display: grid;
+  grid-template-columns: repeat(4 1fr);
+  row-gap: 4px;
+  margin-top: 30px;
+ 
+ 
+}
+
+.gridseccont i{
+ width: 18px;
+ height: 18px;
+ justify-content: center;
+ align-items: center;
+ border-radius: 8px;
+ display: flex;
+ background-color: black;
+ color: orange;
+}
+
+
+
+
+.gridseca1,.gridseca2,.gridseca3,.gridseca4{
+   padding: 6px;
+  border: 2px solid white;
+  width: 360px;
+  border-radius: 8px;
+  background-color: white;
+  display: flex;
+
+  justify-content: space-between;
+  font-size: 14px;
+
+}
+
+
+
+
+.noteSec{
+  margin-top: 30px;
+  margin-left: 75px;
+}
+
+.noteSec span{
+color: rgba(0, 0, 0, 0.699);
+
+}
+
+.noteSec h3{
+  font-size: 14px;
+  color: rgb(128, 128, 128);
+}
+
+.Benefits{
+border-top: 1px  solid rgba(128, 128, 128, 0.199);
+
+
+
+
+  gap: 10em;
+
+}
+
+.benhead{
+text-align: center;
+margin-top: 90px;
+line-height: 1.2%;
+}
+
+.benhead h3{
+  font-size: 30px;
+  font-weight: bold;
+
+}
+
+.benhead h4{
+  font-size: 11px;
+  color: rgba(128, 128, 128, 0.993);
+}
+
+.benhead span{
+  color: rgba(0, 0, 0, 0.699);
+}
+
+
+
+.gridBen{
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+
+}
+
+.firstchild{
+
+  padding: 10px;
+  line-height: 2.5;
+}
+
+.firstchild h3{
+  font-size: 16px;
+  font-weight: bold;
+
+}
+
+.firstchild p {
+  color: rgb(128, 128, 128);
+  font-size: 15px;
+   font-weight: 500;
+}
+
+.FirstBen{
+  display: flex;
+  background-color: white;
+  padding: 6px;
+  border-radius: 12px;
+  gap: 3em;
+  height: 350px;
+  background-color: white;
+}
+
+
+
+.SecondBen{
+  border: 2px solid rgba(128, 128, 128, 0.253);
+  padding: 10px;
+  border-radius: 18px;
+ background-color: #f0f0f0;
+  line-height: 2.5;
+  bor
+
+}
+
+
+
+.SecondBen h3{
+  font-size: 15px;
+  font-weight: bold;
+}
+
+
+.SecondBen p{
+color:black;
+  font-size: 15px;
+   font-weight: 500;
+   border-bottom: 1px solid #d9d9d9;
+}
+ 
+
+.ThirdBen{
+  border: 2px solid black;
+   border-radius: 18px;
+   /* color: #C12A01; */
+background: linear-gradient(135deg, #C12A01, #441E14, #000000);
+   color: white;
+   padding: 10px;
+  line-height: 2.5;
+}
+
+.ThirdBen h3{
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.ThirdBen p{
+color:white;
+  font-size: 15px;
+   font-weight: 500;
+   border-bottom: 1px solid black;
+}
+
+.reeceCont{
+  display: flex;
+  gap: 3px;
+}
+
+.Preface{
+  display: flex;
+  gap: 17em;
+  justify-content: center;
+  border-top: 1px  solid rgba(128, 128, 128, 0.199);
+
+  margin: 90px 0;
+   
+ 
+
+
+   
+}
+
+.Principles{
+  gap: 2em;
+  margin-top: 60px;
+ 
+}
+
+.Principles h3{
+   color: rgba(0, 0, 0, 0.699);
+   font-size: 23px;
+   font-weight: bold;
+}
+
+.Principles h4{
+  color: grey;
+  font-size: 12px;
+  font-weight: 500px;
+  
+}
+
+.Pri-grid{
+  display: grid;
+  grid-template-columns: repeat(1, 420px);
+
+gap: 13px;
+margin-top: 80px;
+
+}
+
+
+.Pri-box{
+  border: 2px solid black;
+  border-radius: 9px;
+  padding: 12px;
+  background-color: black;
+  color: white;
+  font-size: 13px;
+ font-weight: bold;
+ margin-top:180px;
+}
+
+.Pri-gridbox{
+border: 2px solid white;
+border-radius: 8px;
+background-color: white;
+padding: 1px;
+}
+
+.Pri-gridbox p{
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+
+.test-foot{
+ 
+  border-top: 1px  solid rgba(128, 128, 128, 0.199);
+  border-bottom: 1px  solid rgba(128, 128, 128, 0.199);
+}
+
+
+.foot-box{
+  display: flex;
+  margin-top: 100px;
+  border: 2px solid grey;
+  border-radius: 12px;
+  gap: 10em;
+  
+ background-color: white;
+ justify-content: space-around;
+
+ 
+
+}
+
+
+
+
+
+.Lens-intr{
+  line-height: 10%; 
+  justify-content: space-between;
+
+
+}
+
+
+.Lens-intr h4{
+  font-size: 18px;
+}
+
+.Lens-intr p{
+  font-size: 12px;
+  color: rgb(128, 128, 128);
+}
+
+.Accessbtn{
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.Request{
+  border: 1px solid black;
+  border-radius: 18px;
+  /* padding: 7px; */
+  background-color: black;
+  color: white;
+  font-size: 12px;
+  height: 40px;
+  width: 150px;
+  display: inline-flex;
+  gap: 8px;
+}
+
+.Request i{
+
+  color: black;
+  background: none;
+  margin-top: 8px;
+
+  background-color: white;
+}
+
+.LearnMor{
+   border: 1px solid black;
+  border-radius: 18px;
+  /* padding: 7px; */
+  background-color: white;
+  color: black;
+  font-size: 12px;
+  height: 40px;
+  width: 130px;
+  display: inline-flex;
+  gap: 8px;
+
+}
+
+.LearnMor i{
+   color: black;
+  background: none;
+  margin-top: 10px;
+
+
+}
+
+Footer{
+  margin-top: 80px;
+  border: 1px  solid rgba(128, 128, 128, 0.199);
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 16px;
+  background-color: rgba(128, 128, 128, 0.199) ;
+}
