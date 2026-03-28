@@ -5,9 +5,6 @@ body {
   background-color: rgba(128, 128, 128, 0.473);
   width: 1200px;
   margin: 0 auto;
-
-  
-  
 }
 
 /* HEADER */
@@ -161,7 +158,6 @@ nav {
   padding: 11px;
   font-size: 14px;
   background-color: rgba(128, 128, 128, 0.26);
-
 }
 
 .act-elt span {
@@ -224,12 +220,11 @@ nav {
 .lenscol {
   font-size: 29px;
   font-weight: bold;
-  font
 }
 
-.lenscol span {
-  color: rgba(0, 0, 0, 0.699);
-}
+/* .lenscol span {
+
+} */
 
 .understand {
   font-size: 11px;
@@ -344,9 +339,8 @@ nav {
 
 /* 6th section */
 
-.Core{
-  border-bottom:1px solid rgba(128, 128, 128, 0.199);
-
+.Core {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.199);
 }
 .CoreHead {
   text-align: center;
@@ -410,7 +404,7 @@ nav {
 }
 
 .grid-a5 {
-background-color: rgba(255, 255, 255, 0.418);;
+  background-color: rgba(255, 255, 255, 0.418);
 }
 
 .Content {
@@ -423,7 +417,7 @@ background-color: rgba(255, 255, 255, 0.418);;
   justify-content: center;
   align-content: center;
   gap: 2em;
-  margin-top: 80px ;
+  margin-top: 80px;
 }
 
 .Advanced {
@@ -487,96 +481,80 @@ background-color: rgba(255, 255, 255, 0.418);;
 .WUL {
   margin-top: 80px;
   border-top: 1px solid rgba(128, 128, 128, 0.199);
-
 }
 
 .Who-Use {
   text-align: center;
-  
 }
 
-.Who-Use h3{
+.Who-Use h3 {
   font-size: 26px;
 }
 
 .WUL-grid {
-
-   border: 2px solid rgba(128, 128, 128, 0.199);
-  border-radius:20px;
+  border: 2px solid rgba(128, 128, 128, 0.199);
+  border-radius: 20px;
   width: 680px;
   margin: 0 auto;
   justify-items: center;
   padding: 40px 60px;
-  background-color: rgba(255, 255, 255, 0.418);;
-
+  background-color: rgba(255, 255, 255, 0.418);
 }
 
 .WUL-head {
   display: flex;
   gap: 10em;
   font-size: 14px;
-  
-
 }
 
-.Wul-gridlens{
-
+.Wul-gridlens {
   display: grid;
   grid-template-columns: repeat(2, 300px);
   grid-template-rows: 50px 50px 50px 50px;
   margin: 0 auto;
-column-gap: 5em;
-row-gap: 2px;
-
-
-
- 
+  column-gap: 5em;
+  row-gap: 2px;
 }
 
-.WUL-gridbox{
+.WUL-gridbox {
   border: 2px solid white;
-border-radius: 13px;
-padding: 8px;
- background-color: white;
+  border-radius: 13px;
+  padding: 8px;
+  background-color: white;
 }
 
-
-.SandE{
+.SandE {
   display: flex;
   gap: 5em;
-justify-content: center;
+  justify-content: center;
 
-
-margin: 60px 0;
-border-top: 1px  solid rgba(128, 128, 128, 0.199);
-;
+  margin: 60px 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.199);
 }
 
-.gridseccont{
+.gridseccont {
   display: grid;
   grid-template-columns: repeat(4 1fr);
   row-gap: 4px;
   margin-top: 30px;
- 
- 
 }
 
-.gridseccont i{
- width: 18px;
- height: 18px;
- justify-content: center;
- align-items: center;
- border-radius: 8px;
- display: flex;
- background-color: black;
- color: orange;
+.gridseccont i {
+  width: 18px;
+  height: 18px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  display: flex;
+  background-color: black;
+  color: orange;
 }
 
-
-
-
-.gridseca1,.gridseca2,.gridseca3,.gridseca4{
-   padding: 6px;
+.gridseca1,
+.gridseca2,
+.gridseca3,
+.gridseca4 {
+  padding: 6px;
   border: 2px solid white;
   width: 360px;
   border-radius: 8px;
@@ -585,86 +563,71 @@ border-top: 1px  solid rgba(128, 128, 128, 0.199);
 
   justify-content: space-between;
   font-size: 14px;
-
 }
 
-
-
-
-.noteSec{
+.noteSec {
   margin-top: 30px;
   margin-left: 75px;
 }
 
-.noteSec span{
-color: rgba(0, 0, 0, 0.699);
-
+.noteSec span {
+  color: rgba(0, 0, 0, 0.699);
 }
 
-.noteSec h3{
+.noteSec h3 {
   font-size: 14px;
   color: rgb(128, 128, 128);
 }
 
-.Benefits{
-border-top: 1px  solid rgba(128, 128, 128, 0.199);
-
-
-
+.Benefits {
+  border-top: 1px solid rgba(128, 128, 128, 0.199);
 
   gap: 10em;
-
 }
 
-.benhead{
-text-align: center;
-margin-top: 90px;
-line-height: 1.2%;
+.benhead {
+  text-align: center;
+  margin-top: 90px;
+  line-height: 1.2%;
 }
 
-.benhead h3{
+.benhead h3 {
   font-size: 30px;
   font-weight: bold;
-
 }
 
-.benhead h4{
+.benhead h4 {
   font-size: 11px;
   color: rgba(128, 128, 128, 0.993);
 }
 
-.benhead span{
+.benhead span {
   color: rgba(0, 0, 0, 0.699);
 }
 
-
-
-.gridBen{
+.gridBen {
   margin-top: 50px;
   display: flex;
   justify-content: center;
-
 }
 
-.firstchild{
-
+.firstchild {
   padding: 10px;
   line-height: 2.5;
 }
 
-.firstchild h3{
+.firstchild h3 {
   font-size: 16px;
   font-weight: bold;
-
 }
 
 .firstchild p {
   color: rgb(128, 128, 128);
   font-size: 15px;
-   font-weight: 500;
+  font-weight: 500;
 }
 
-.FirstBen{
+.FirstBen {
   display: flex;
   background-color: white;
   padding: 6px;
@@ -674,177 +637,147 @@ line-height: 1.2%;
   background-color: white;
 }
 
-
-
-.SecondBen{
+.SecondBen {
   border: 2px solid rgba(128, 128, 128, 0.253);
   padding: 10px;
   border-radius: 18px;
- background-color: #f0f0f0;
+  background-color: #f0f0f0;
   line-height: 2.5;
-  bor
-
 }
 
-
-
-.SecondBen h3{
+.SecondBen h3 {
   font-size: 15px;
   font-weight: bold;
 }
 
-
-.SecondBen p{
-color:black;
+.SecondBen p {
+  color: black;
   font-size: 15px;
-   font-weight: 500;
-   border-bottom: 1px solid #d9d9d9;
+  font-weight: 500;
+  border-bottom: 1px solid #d9d9d9;
 }
- 
 
-.ThirdBen{
+.ThirdBen {
   border: 2px solid black;
-   border-radius: 18px;
-   /* color: #C12A01; */
-background: linear-gradient(135deg, #C12A01, #441E14, #000000);
-   color: white;
-   padding: 10px;
+  border-radius: 18px;
+  /* color: #C12A01; */
+  background: linear-gradient(135deg, #c12a01, #441e14, #000000);
+  color: white;
+  padding: 10px;
   line-height: 2.5;
 }
 
-.ThirdBen h3{
+.ThirdBen h3 {
   font-size: 15px;
   font-weight: bold;
 }
 
-.ThirdBen p{
-color:white;
+.ThirdBen p {
+  color: white;
   font-size: 15px;
-   font-weight: 500;
-   border-bottom: 1px solid black;
+  font-weight: 500;
+  border-bottom: 1px solid black;
 }
 
-.reeceCont{
+.reeceCont {
   display: flex;
   gap: 3px;
 }
 
-.Preface{
+.Preface {
   display: flex;
   gap: 17em;
   justify-content: center;
-  border-top: 1px  solid rgba(128, 128, 128, 0.199);
+  border-top: 1px solid rgba(128, 128, 128, 0.199);
 
   margin: 90px 0;
-   
- 
-
-
-   
 }
 
-.Principles{
+.Principles {
   gap: 2em;
   margin-top: 60px;
- 
 }
 
-.Principles h3{
-   color: rgba(0, 0, 0, 0.699);
-   font-size: 23px;
-   font-weight: bold;
+.Principles h3 {
+  color: rgba(0, 0, 0, 0.699);
+  font-size: 23px;
+  font-weight: bold;
 }
 
-.Principles h4{
+.Principles h4 {
   color: grey;
   font-size: 12px;
   font-weight: 500px;
-  
 }
 
-.Pri-grid{
+.Pri-grid {
   display: grid;
   grid-template-columns: repeat(1, 420px);
 
-gap: 13px;
-margin-top: 80px;
-
+  gap: 13px;
+  margin-top: 80px;
 }
 
-
-.Pri-box{
+.Pri-box {
   border: 2px solid black;
   border-radius: 9px;
   padding: 12px;
   background-color: black;
   color: white;
   font-size: 13px;
- font-weight: bold;
- margin-top:180px;
+  font-weight: bold;
+  margin-top: 180px;
 }
 
-.Pri-gridbox{
-border: 2px solid white;
-border-radius: 8px;
-background-color: white;
-padding: 1px;
+.Pri-gridbox {
+  border: 2px solid white;
+  border-radius: 8px;
+  background-color: white;
+  padding: 1px;
 }
 
-.Pri-gridbox p{
+.Pri-gridbox p {
   margin-left: 10px;
   font-size: 14px;
 }
 
-
-.test-foot{
- 
-  border-top: 1px  solid rgba(128, 128, 128, 0.199);
-  border-bottom: 1px  solid rgba(128, 128, 128, 0.199);
+.test-foot {
+  border-top: 1px solid rgba(128, 128, 128, 0.199);
+  border-bottom: 1px solid rgba(128, 128, 128, 0.199);
 }
 
-
-.foot-box{
+.foot-box {
   display: flex;
   margin-top: 100px;
   border: 2px solid grey;
   border-radius: 12px;
   gap: 10em;
-  
- background-color: white;
- justify-content: space-around;
 
- 
-
+  background-color: white;
+  justify-content: space-around;
 }
 
-
-
-
-
-.Lens-intr{
-  line-height: 10%; 
+.Lens-intr {
+  line-height: 10%;
   justify-content: space-between;
-
-
 }
 
-
-.Lens-intr h4{
+.Lens-intr h4 {
   font-size: 18px;
 }
 
-.Lens-intr p{
+.Lens-intr p {
   font-size: 12px;
   color: rgb(128, 128, 128);
 }
 
-.Accessbtn{
+.Accessbtn {
   display: flex;
   gap: 8px;
   margin-top: 15px;
 }
 
-.Request{
+.Request {
   border: 1px solid black;
   border-radius: 18px;
   /* padding: 7px; */
@@ -857,8 +790,7 @@ padding: 1px;
   gap: 8px;
 }
 
-.Request i{
-
+.Request i {
   color: black;
   background: none;
   margin-top: 8px;
@@ -866,8 +798,8 @@ padding: 1px;
   background-color: white;
 }
 
-.LearnMor{
-   border: 1px solid black;
+.LearnMor {
+  border: 1px solid black;
   border-radius: 18px;
   /* padding: 7px; */
   background-color: white;
@@ -877,25 +809,20 @@ padding: 1px;
   width: 130px;
   display: inline-flex;
   gap: 8px;
-
 }
 
-.LearnMor i{
-   color: black;
+.LearnMor i {
+  color: black;
   background: none;
   margin-top: 10px;
-
-
 }
 
-Footer{
+Footer {
   margin-top: 80px;
-  border: 1px  solid rgba(128, 128, 128, 0.199);
+  border: 1px solid rgba(128, 128, 128, 0.199);
   display: flex;
   justify-content: space-between;
   font-size: 13px;
   padding: 16px;
-  background-color: rgba(128, 128, 128, 0.199) ;
+  background-color: rgba(128, 128, 128, 0.199);
 }
-
-
